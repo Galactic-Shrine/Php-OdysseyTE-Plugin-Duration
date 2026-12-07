@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en" target-language="it" datatype="plaintext" original="duration">
+    <body>
+      <trans-unit id="duration.Y.one">
+        <source>%d year</source>
+        <target>%d anno</target>
+      </trans-unit>
+      <trans-unit id="duration.Y.other">
+        <source>%d years</source>
+        <target>%d anni</target>
+      </trans-unit>
+      <trans-unit id="duration.W.one">
+        <source>%d week</source>
+        <target>%d settimana</target>
+      </trans-unit>
+      <trans-unit id="duration.W.other">
+        <source>%d weeks</source>
+        <target>%d settimane</target>
+      </trans-unit>
+      <trans-unit id="duration.D.one">
+        <source>%d day</source>
+        <target>%d giorno</target>
+      </trans-unit>
+      <trans-unit id="duration.D.other">
+        <source>%d days</source>
+        <target>%d giorni</target>
+      </trans-unit>
+      <trans-unit id="duration.H.one">
+        <source>%d hour</source>
+        <target>%d ora</target>
+      </trans-unit>
+      <trans-unit id="duration.H.other">
+        <source>%d hours</source>
+        <target>%d ore</target>
+      </trans-unit>
+      <trans-unit id="duration.M.one">
+        <source>%d minute</source>
+        <target>%d minuto</target>
+      </trans-unit>
+      <trans-unit id="duration.M.other">
+        <source>%d minutes</source>
+        <target>%d minuti</target>
+      </trans-unit>
+      <trans-unit id="duration.S.one">
+        <source>%d second</source>
+        <target>%d secondo</target>
+      </trans-unit>
+      <trans-unit id="duration.S.other">
+        <source>%d seconds</source>
+        <target>%d secondi</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

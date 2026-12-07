@@ -1,0 +1,14 @@
+{
+  "duration.Y.one": "%d年",
+  "duration.Y.other": "%d年",
+  "duration.W.one": "%d週間",
+  "duration.W.other": "%d週間",
+  "duration.D.one": "%d日",
+  "duration.D.other": "%d日",
+  "duration.H.one": "%d時間",
+  "duration.H.other": "%d時間",
+  "duration.M.one": "%d分",
+  "duration.M.other": "%d分",
+  "duration.S.one": "%d秒",
+  "duration.S.other": "%d秒"
+}

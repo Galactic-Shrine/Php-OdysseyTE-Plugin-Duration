@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<translations>
+  <entry key="duration.Y.one">%d year</entry>
+  <entry key="duration.Y.other">%d years</entry>
+  <entry key="duration.W.one">%d week</entry>
+  <entry key="duration.W.other">%d weeks</entry>
+  <entry key="duration.D.one">%d day</entry>
+  <entry key="duration.D.other">%d days</entry>
+  <entry key="duration.H.one">%d hour</entry>
+  <entry key="duration.H.other">%d hours</entry>
+  <entry key="duration.M.one">%d minute</entry>
+  <entry key="duration.M.other">%d minutes</entry>
+  <entry key="duration.S.one">%d second</entry>
+  <entry key="duration.S.other">%d seconds</entry>
+</translations>

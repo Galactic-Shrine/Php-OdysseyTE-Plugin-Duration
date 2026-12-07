@@ -1,0 +1,14 @@
+{
+  "duration.Y.one": "%d an",
+  "duration.Y.other": "%d ans",
+  "duration.W.one": "%d semaine",
+  "duration.W.other": "%d semaines",
+  "duration.D.one": "%d jour",
+  "duration.D.other": "%d jours",
+  "duration.H.one": "%d heure",
+  "duration.H.other": "%d heures",
+  "duration.M.one": "%d minute",
+  "duration.M.other": "%d minutes",
+  "duration.S.one": "%d seconde",
+  "duration.S.other": "%d secondes"
+}

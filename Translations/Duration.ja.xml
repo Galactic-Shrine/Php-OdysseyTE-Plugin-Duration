@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<translations>
+  <entry key="duration.Y.one">%d年</entry>
+  <entry key="duration.Y.other">%d年</entry>
+  <entry key="duration.W.one">%d週間</entry>
+  <entry key="duration.W.other">%d週間</entry>
+  <entry key="duration.D.one">%d日</entry>
+  <entry key="duration.D.other">%d日</entry>
+  <entry key="duration.H.one">%d時間</entry>
+  <entry key="duration.H.other">%d時間</entry>
+  <entry key="duration.M.one">%d分</entry>
+  <entry key="duration.M.other">%d分</entry>
+  <entry key="duration.S.one">%d秒</entry>
+  <entry key="duration.S.other">%d秒</entry>
+</translations>
